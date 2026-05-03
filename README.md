@@ -13,8 +13,6 @@ This project models how a company's internal IT support process works:
 - Every action is tracked through ticket logs
 - Management can query the data to monitor workload, performance, and recurring issues
 
-The scenario is intentionally realistic — the tables, data, and queries mirror what you would actually work with in an IT support environment.
-
 ---
 
 ## Database Structure
