@@ -1,6 +1,3 @@
--- IT Support Ticket SQL Project
--- Database schema for a small IT support ticketing system
-
 DROP TABLE IF EXISTS ticket_logs;
 DROP TABLE IF EXISTS tickets;
 DROP TABLE IF EXISTS ticket_categories;
